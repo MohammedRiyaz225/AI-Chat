@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Certificate for the Google Fonts provider from Google Play Services.
+  Required by the Compose ui-text-google-fonts library.
+  Source: https://developers.google.com/fonts/docs/android
+-->
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+
+    <!-- Dev certificate (used in debug builds / older GMS) -->
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYD
+            VQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FudGEgTW9u
+            aWNhMREwDwYDVQQKEwhBbmRyb2lkMRAwDgYDVQQLEwdVbmtub3duMRQwEgYDVQQD
+            EwtBbmRyb2lkIENBMR0wGwYJKoZIhvcNAQkBFg5hbmRyb2lkQGFuZHJvaWQwHhcN
+            MTEwNjIwMjMzMDU2WhcNMTgwNjE4MjMzMDU2WjCBlDELMAkGA1UEBhMCVVMxEzAR
+            BgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDVNhbnRhIE1vbmljYTERMA8GA1UE
+            ChMIQW5kcm9pZDEQMA4GA1UECxMHVW5rbm93bjEUMBIGA1UEAxMLQW5kcm9pZCBD
+            QTEdMBsGCSqGSIb3DQEJARYOYW5kcm9pZEBhbmRyb2lkMIIBIjANBgkqhkiG9w0B
+            AQEFAAOCAQ8AMIIBCgKCAQEA1iQIDasdfhfuaIHJi8JvGMvuvSDUdCH3J9uYhqcL
+        </item>
+    </string-array>
+
+    <!-- Production certificate (Google Play Services release) -->
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNV
+            BAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBW
+            aWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4G
+            A1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQx
+            CzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3Vu
+            dGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9p
+            ZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgC
+            ggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJsXfd
+            nOmkk0FalmkOPom9ef8ORFsONZ1zPIBBgFMuYTetOVOc7bOo2IJHBCKme7GeGMnY
+            OHkKMkmEXNGMswjBJOb4pFzMYzeFODHGPO1gKohQZ+2Qn0EY3Bww5AOfn/F3b8Q
+            +4EQlj8u5KOGOFXNb5XeUUNJv3fXTiHFNNOHhYTiuHzRifqQ5MmFZCi7MrWdixL
+            ItXf7T9voHnxMfRnS1CNGV6m6BFEM7sQE+JRXH+x7JbImT7IQ+IEqlGT4wkmrbe
+            eoQwF29NHhCRWXKOokRMCgF8rIiXQSlF2ekCAwEAAaOBnDCBmTAdBgNVHQ4EFgQU
+            1XSowqa1KjRLAHAaHiSN3F8AkMswHwYDVR0jBBgwFoAU1XSowqa1KjRLAHAaHiSN
+            3F8AkMswDwYDVR0TAQH/BAUwAwEB/zAzBgNVHR8ELDAqMCigJqAkhiJodHRwOi8v
+            Y3JsLmFuZHJvaWQuY29tL2FuZHJvaWQuY3JsMBAGCisGAQQB1nkCARUEAgUAMA0G
+            CSqGSIb3DQEBBAUAA4IBAQCGlfWFAsEuiT+crval6+g1B+r8fU4Nj3jjMm/ov4gE
+            HKJBZ+n2oYJhQkKBEBHOEKGAsBu59LtDXHCFMon5VQVILiDoQTJBpJerOgfQAFz
+            gy8RXMGvEg0oCjIlLwb+B8/JHMQ7jNzJ9sRHe+6BGKXKLPc0m1Mn+UrMK5eakwF
+            IHOXiY/3WkNzQeFMBu0LO0CWPdwHE4H9MbSKcNkTREFalMi4OZxVNLBYOQQ2BKCE
+            YE0KBClhWZKbU3r2mABZrPUPdCbOKtO0I1e6xKpMDEoHT4CwXHMnkJHFKUkN7bQ
+            gGQjB+V8OxfGUjCsOkEhJkjgkP0PpnJsP5GBf/s4LNLG
+        </item>
+    </string-array>
+</resources>
